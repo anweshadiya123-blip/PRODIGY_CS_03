@@ -1,3 +1,16 @@
+const togglePasswordBtn = document.getElementById('togglePassword');
+const passwordInput = document.getElementById('password');
+
+togglePasswordBtn.addEventListener('click', function() {
+    if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        togglePasswordBtn.textContent = 'Hide Password';
+    } else {
+        passwordInput.type = 'password';
+        togglePasswordBtn.textContent = 'Show Password';
+    }
+});
+
 const form = document.querySelector('form');
 form.addEventListener('submit', function (event) {
     event.preventDefault();
